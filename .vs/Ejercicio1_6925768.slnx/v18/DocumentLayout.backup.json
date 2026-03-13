@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio1_6925768\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43BB2F7D-3BC8-47D4-90C9-A400C7193CF6}|Ejercicio1_6925768\\Ejercicio1_6925768.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio1_6925768\\ejercicio1_6925768\\productsentercookies.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{43BB2F7D-3BC8-47D4-90C9-A400C7193CF6}|Ejercicio1_6925768\\Ejercicio1_6925768.csproj|solutionrelative:ejercicio1_6925768\\productsentercookies.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BB2F7D-3BC8-47D4-90C9-A400C7193CF6}|Ejercicio1_6925768\\Ejercicio1_6925768.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio1_6925768\\ejercicio1_6925768\\productconfirmcookies.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BB2F7D-3BC8-47D4-90C9-A400C7193CF6}|Ejercicio1_6925768\\Ejercicio1_6925768.csproj|solutionrelative:ejercicio1_6925768\\productconfirmcookies.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BB2F7D-3BC8-47D4-90C9-A400C7193CF6}|Ejercicio1_6925768\\Ejercicio1_6925768.csproj|c:\\users\\danny\\desktop\\3 tercer a\u00F1o\\arcides gang\\practica 3\\asp.net\\ejercicio1_6925768\\ejercicio1_6925768\\productsentercookies.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BB2F7D-3BC8-47D4-90C9-A400C7193CF6}|Ejercicio1_6925768\\Ejercicio1_6925768.csproj|solutionrelative:ejercicio1_6925768\\productsentercookies.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BB2F7D-3BC8-47D4-90C9-A400C7193CF6}|Ejercicio1_6925768\\Ejercicio1_6925768.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio1_6925768\\ejercicio1_6925768\\productconfirmcookies.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{43BB2F7D-3BC8-47D4-90C9-A400C7193CF6}|Ejercicio1_6925768\\Ejercicio1_6925768.csproj|solutionrelative:ejercicio1_6925768\\productconfirmcookies.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductConfirmCookies.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio1_6925768\\Ejercicio1_6925768\\ProductConfirmCookies.aspx.cs",
+              "RelativeDocumentMoniker": "Ejercicio1_6925768\\ProductConfirmCookies.aspx.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio1_6925768\\Ejercicio1_6925768\\ProductConfirmCookies.aspx.cs",
+              "RelativeToolTip": "Ejercicio1_6925768\\ProductConfirmCookies.aspx.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAApwA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T01:12:33.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductConfirmCookies.aspx",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio1_6925768\\Ejercicio1_6925768\\ProductConfirmCookies.aspx",
+              "RelativeDocumentMoniker": "Ejercicio1_6925768\\ProductConfirmCookies.aspx",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio1_6925768\\Ejercicio1_6925768\\ProductConfirmCookies.aspx",
+              "RelativeToolTip": "Ejercicio1_6925768\\ProductConfirmCookies.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-13T00:53:57.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsEnterCookies.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio1_6925768\\Ejercicio1_6925768\\ProductsEnterCookies.aspx.cs",
+              "RelativeDocumentMoniker": "Ejercicio1_6925768\\ProductsEnterCookies.aspx.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio1_6925768\\Ejercicio1_6925768\\ProductsEnterCookies.aspx.cs",
+              "RelativeToolTip": "Ejercicio1_6925768\\ProductsEnterCookies.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAjwBoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T00:50:46.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsEnterCookies.aspx",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio1_6925768\\Ejercicio1_6925768\\ProductsEnterCookies.aspx",
+              "RelativeDocumentMoniker": "Ejercicio1_6925768\\ProductsEnterCookies.aspx",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio1_6925768\\Ejercicio1_6925768\\ProductsEnterCookies.aspx",
+              "RelativeToolTip": "Ejercicio1_6925768\\ProductsEnterCookies.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-12T23:48:29.522Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
